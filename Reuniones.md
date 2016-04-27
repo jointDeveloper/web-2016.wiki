@@ -15,17 +15,16 @@ Lo ideal es que todos vayamos en la misa etapa, cada uno trabajando en su secci�
 
 ### Desarrollo:
 
-    **Index :** CaroJ, Maria Paz 
-    **¿Quienes somos? :** Yen 
+    **Index :** Maria Paz 
+    **¿Quienes somos? :** Yen, Moreno 
     **Comunidad :**  Naranjita Golden
-    **Portafolio de servicios :** Giseth Grimaldo
+    **Portafolio de servicios :** Giseth Grimaldo, Vicky
     **Videos/Galeria Fotos :** CaroJ.
     **Perfiles :** CaroG, Catalina Castro.
     **Blog :** Melissa.
-    **Eventos :** Maria Paz
-    **Contacto :** Alejo, Victoria.
-    **Backend:** Sebastián(Baldor) - Alejo - Melissa - CaroJ, Yen Gómez.
-    **Portafolio de Servicios:** Gise.
+    **Eventos :** Angélica
+    **Contacto :** Alejo
+    **Backend:** Baldor, Leiver
 
 Cosas a tener en cuenta:
 
