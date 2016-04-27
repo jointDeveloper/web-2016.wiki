@@ -20,7 +20,7 @@ Lo ideal es que todos vayamos en la misa etapa, cada uno trabajando en su secci√
     **Comunidad :**  Naranjita Golden
     **Portafolio de servicios :** Giseth Grimaldo
     **Videos/Galeria Fotos :** CaroJ.
-    **Perfiles :** CaroG.
+    **Perfiles :** CaroG, Catalina.
     **Blog :** Melissa.
     **Eventos :** Maria Paz
     **Contacto :** Alejo, Victoria.
