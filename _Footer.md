@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/robot_negro.png" style="with: 100px"/>
+<img src="https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/robot_negro.png" style="width: 100px"/>
