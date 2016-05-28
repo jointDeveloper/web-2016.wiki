@@ -1,5 +1,5 @@
 <div style="width:10%">
-<img src="https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/robot_negro.png"  />
+<img src="https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/Logo.png"  />
 </div>
 
 # Lista de Actividades a Desarrollar
