@@ -1,1 +1,1 @@
-jointDeveloper - 2016
+jointDeveloper
