@@ -1,6 +1,4 @@
-<div style="width:10%">
-<img src="https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/Logo.png"  />
-</div>
+![](https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/Logo.png)
 
 # Lista de Actividades a Desarrollar
 
@@ -10,3 +8,5 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 
 Referencias
 * https://github.com/jlord/git-it
+
+## HTML y CSS
