@@ -10,5 +10,8 @@ Referencias
 * https://github.com/jlord/git-it
 
 ## HTML y CSS
-
+##Introducción básica de HTML5 y CSS3.
+Referencias
+*https://goo.gl/TXDDtq
+*http://www.w3schools.com/
 ## Javascript
