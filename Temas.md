@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/2533de4836a643d046b23be9c4704065610f964f/IMG/Logo.png)
+![](https://raw.githubusercontent.com/jointDeveloper/Aprendizaje-Web/gh-pages/IMG/robot-logo.png)
 
 # Lista de Actividades a Desarrollar
 
