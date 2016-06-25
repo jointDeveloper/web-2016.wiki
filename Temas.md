@@ -25,3 +25,28 @@ REFERENCIAS
 * https://skillcrush.com/skillcrush-10-day-bootcamp/
 
 ## Javascript
+
+## JQuery
+
+### Temas para charlas futuras:
+* [NPM y Bower](https://bower.io/)
+* [Node.js](https://nodejs.org/en/)
+* [PHP](http://www.phpya.com.ar/)
+* [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
+* [Express](http://expressjs.com/es/)
+* [JQuery Mobile](https://jquerymobile.com/)
+* [Electron](http://electron.atom.io/)
+* [Web Components](http://webcomponents.org/)
+* [Polymer](https://www.polymer-project.org/1.0/)
+* [Socket.io](http://socket.io/)
+* [Angular.js](https://angularjs.org/)
+* [Materialize y CSS avanzado](http://materializecss.com/)
+* [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
+* Graficos con JS y HTML5:
+  - [D3](https://d3js.org/)
+  - [Canvas](http://canvasjs.com/)
+  - [SVG](http://svgjs.com/)
+  - [C3.js](http://c3js.org/)
+* [Apps moviles con Cordova](https://cordova.apache.org/)
+
+
