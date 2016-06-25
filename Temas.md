@@ -34,6 +34,8 @@ REFERENCIAS
 * [PHP](http://www.phpya.com.ar/)
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
 * [Express](http://expressjs.com/es/)
+* [Typescript](https://www.typescriptlang.org)
+* [Google App Script](https://www.google.com/script/start/)
 * [JQuery Mobile](https://jquerymobile.com/)
 * [Electron](http://electron.atom.io/)
 * [Web Components](http://webcomponents.org/)
