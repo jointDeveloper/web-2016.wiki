@@ -29,12 +29,13 @@ REFERENCIAS
 ## JQuery
 
 ## Temas para charlas futuras:
+*[Introucción al pensamiento lógico]
 * NodeBots - Caro G
-* [NPM y Bower](https://bower.io/)
-* [Node.js](https://nodejs.org/en/)
+* [NPM y Bower](https://bower.io/)-
+* [Node.js](https://nodejs.org/en/) - (Diego Math)
 * [PHP](http://www.phpya.com.ar/)
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
-* [Express](http://expressjs.com/es/)
+* [Express](http://expressjs.com/es/) - Leiver Andres  
 * [Typescript](https://www.typescriptlang.org)
 * [Google App Script](https://www.google.com/script/start/)
 * [JQuery Mobile](https://jquerymobile.com/)
@@ -45,11 +46,17 @@ REFERENCIAS
 * [Angular.js](https://angularjs.org/)
 * [Materialize y CSS avanzado](http://materializecss.com/)
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
-* Graficos con JS y HTML5:
-  - [D3](https://d3js.org/)
+*[Cordoba]-Andres Guillermo Velazquez Gómez
+*[Ardunino]-John Osorio
+*[SQL] 
+*[BOOSTRAP]-Maria Paz
+* Gráficos con JS y HTML5:
+  - [D3](https://d3js.org/)-Sebastian Silva
   - [Canvas](http://canvasjs.com/)
   - [SVG](http://svgjs.com/)
   - [C3.js](http://c3js.org/)
 * [Apps moviles con Cordova](https://cordova.apache.org/)
+*[Complejidad de Algoritmos].
+* [Charla de circuitos electricos con arduino] Vicky Davila
 
 
