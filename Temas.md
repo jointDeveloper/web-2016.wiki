@@ -28,7 +28,7 @@ REFERENCIAS
 
 ## JQuery
 
-### Temas para charlas futuras:
+## Temas para charlas futuras:
 * [NPM y Bower](https://bower.io/)
 * [Node.js](https://nodejs.org/en/)
 * [PHP](http://www.phpya.com.ar/)
