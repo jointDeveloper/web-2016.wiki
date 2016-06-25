@@ -62,5 +62,6 @@ REFERENCIAS
 *[Android] - Giseth 
 *[Charla genero en tecnológia]-
 *[Charla de .NET]
-
+*[Manejo de consola en Linux]-
+*[] Ivan que sabe tanto alguna charla.
 
