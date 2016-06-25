@@ -48,7 +48,7 @@ REFERENCIAS
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
 *[Cordoba]-Andres Guillermo Velazquez Gómez
 *[Ardunino]-John Osorio
-*[SQL] 
+*[SQL] -Daniela Zuluaga
 *[BOOSTRAP]-Maria Paz
 * Gráficos con JS y HTML5:
   - [D3](https://d3js.org/)-Sebastian Silva
@@ -58,5 +58,9 @@ REFERENCIAS
 * [Apps moviles con Cordova](https://cordova.apache.org/)
 *[Complejidad de Algoritmos].
 * [Charla de circuitos electricos con arduino] Vicky Davila
+*[Charla de CUDA, OPENCL, and Pycuda] -yen Gómez
+*[Android] - Giseth 
+*[Charla genero en tecnológia]-
+*[Charla de .NET]
 
 
