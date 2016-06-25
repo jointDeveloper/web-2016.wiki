@@ -29,6 +29,7 @@ REFERENCIAS
 ## JQuery
 
 ## Temas para charlas futuras:
+* NodeBots - Caro G
 * [NPM y Bower](https://bower.io/)
 * [Node.js](https://nodejs.org/en/)
 * [PHP](http://www.phpya.com.ar/)
