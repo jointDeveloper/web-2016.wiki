@@ -41,12 +41,11 @@ REFERENCIAS
 * [Typescript](https://www.typescriptlang.org)
 * [Google App Script](https://www.google.com/script/start/)
 * [JQuery Mobile](https://jquerymobile.com/)
-* [Electron](http://electron.atom.io/)
-* [Web Components](http://webcomponents.org/)
-* [Polymer](https://www.polymer-project.org/1.0/)
+* [Electron](http://electron.atom.io/) - Sebastian Duque Restrepo
 * [Socket.io](http://socket.io/)
 * [Angular.js](https://angularjs.org/)
-* [Materialize y CSS avanzado](http://materializecss.com/)
+* [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
+* [Web Components](http://webcomponents.org/) e [introducción a Polymer](https://www.polymer-project.org/1.0/) - Sebastian Duque Restrepo
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
 * [Autenticación](http://noderos.com/autenticacion-por-token-en-nodejs/) por [tokens](https://jwt.io/) y [mejores practicas de seguridad](http://expressjs.com/es/advanced/best-practice-security.html)
 * [Ardunino](https://www.arduino.cc/) - John Osorio
