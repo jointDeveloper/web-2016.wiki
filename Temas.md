@@ -29,7 +29,7 @@ REFERENCIAS
 ## JQuery
 
 ## Temas para charlas futuras:
-* [Introucción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
+* [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
 * [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
 * [Recordando HTML5 y CSS3](http://www.w3schools.com/)
 * [NodeBots](http://nodebots.io/) - Caro Gomez
