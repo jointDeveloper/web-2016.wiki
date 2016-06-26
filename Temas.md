@@ -43,7 +43,7 @@ REFERENCIAS
 * [JQuery Mobile](https://jquerymobile.com/)
 * [Electron](http://electron.atom.io/) - Sebastian Duque Restrepo
 * [Socket.io](http://socket.io/) y [Event Emitter](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
-* [Angular.js](https://angularjs.org/)
+* [Angular.js](https://angularjs.org/) - Angie Melissa
 * [Ghost](https://ghost.org/es/)
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
 * [Web Components](http://webcomponents.org/) e [introducción a Polymer](https://www.polymer-project.org/1.0/) - Sebastian Duque Restrepo
