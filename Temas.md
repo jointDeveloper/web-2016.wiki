@@ -32,7 +32,8 @@ REFERENCIAS
 * [Introucción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
 * [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
 * [Recordando HTML5 y CSS3](http://www.w3schools.com/)
-* [NodeBots](http://nodebots.io/) - Caro G
+* [NodeBots](http://nodebots.io/) - Caro Gomez
+* [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
 * [NPM](https://www.npmjs.com/) y [Bower](https://bower.io/)-
 * [Node.js](https://nodejs.org/en/) - Diego Math
 * [PHP](http://www.phpya.com.ar/)
