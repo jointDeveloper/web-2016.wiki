@@ -34,8 +34,7 @@ REFERENCIAS
 * [Recordando HTML5 y CSS3](http://www.w3schools.com/)
 * [NodeBots](http://nodebots.io/) - Caro Gomez
 * [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
-* [NPM](https://www.npmjs.com/) y [Bower](https://bower.io/)-
-* [Node.js](https://nodejs.org/en/) - Diego Math
+* [NPM](https://www.npmjs.com/), [Bower](https://bower.io/) y [Node.js](https://nodejs.org/en/) - Diego Math
 * [PHP](http://www.phpya.com.ar/)
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
 * [Express](http://expressjs.com/es/) - Leiver Andres  
