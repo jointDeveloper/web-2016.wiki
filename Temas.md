@@ -46,9 +46,9 @@ REFERENCIAS
 * [Angular.js](https://angularjs.org/)
 * [Materialize y CSS avanzado](http://materializecss.com/)
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
-*[Ardunino]-John Osorio
-*[SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
-*[BOOSTRAP](http://getbootstrap.com/) - Maria Paz
+* [Ardunino](https://www.arduino.cc/) - John Osorio
+* [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
+* [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
 * Gráficos con JS y HTML5:
   - [D3](https://d3js.org/) - Sebastian Silva
   - [Canvas](http://canvasjs.com/)
@@ -58,8 +58,8 @@ REFERENCIAS
 * Complejidad de Algoritmos.
 * Charla de circuitos eléctricos con arduino - Vicky Davila
 * Charla de CUDA, OPENCL, and Pycuda - yen Gómez
-*[Android](https://www.android.com/) - Giseth 
+* [Android](https://www.android.com/) - Giseth 
 * Charla genero en tecnológia -
-*[Charla de .NET](https://www.microsoft.com/net)
-*[Manejo de consola en Linux](https://www.cesareox.com/docencia/apuntes/linux/) -
-*[] Ivan que sabe tanto alguna charla.
+* [Charla de .NET](https://www.microsoft.com/net)
+* [Manejo de consola en Linux](https://www.cesareox.com/docencia/apuntes/linux/) -
+* [] Ivan que sabe tanto alguna charla.
