@@ -51,6 +51,7 @@ REFERENCIAS
 * [Autenticación](http://noderos.com/autenticacion-por-token-en-nodejs/) por [tokens](https://jwt.io/) y [mejores practicas de seguridad](http://expressjs.com/es/advanced/best-practice-security.html)
 * [Ardunino](https://www.arduino.cc/) - John Osorio
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
+* [Handlebars.js](http://handlebarsjs.com/)
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
 * [Meteor.js](https://www.meteor.com/)
 * Gráficos con JS y HTML5:
