@@ -29,7 +29,9 @@ REFERENCIAS
 ## JQuery
 
 ## Temas para charlas futuras:
-*[Introucción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
+* [Introucción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
+* [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
+* [Recordando HTML5 y CSS3](http://www.w3schools.com/)
 * [NodeBots](http://nodebots.io/) - Caro G
 * [NPM](https://www.npmjs.com/) y [Bower](https://bower.io/)-
 * [Node.js](https://nodejs.org/en/) - Diego Math
@@ -46,6 +48,7 @@ REFERENCIAS
 * [Angular.js](https://angularjs.org/)
 * [Materialize y CSS avanzado](http://materializecss.com/)
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
+* [Autenticación](http://noderos.com/autenticacion-por-token-en-nodejs/) por [tokens](https://jwt.io/) y [mejores practicas de seguridad](http://expressjs.com/es/advanced/best-practice-security.html)
 * [Ardunino](https://www.arduino.cc/) - John Osorio
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
