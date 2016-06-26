@@ -29,7 +29,7 @@ REFERENCIAS
 ## JQuery
 
 ## Temas para charlas futuras:
-*[Introucción al pensamiento lógico]
+* [Introducción al pensamiento lógico]
 * NodeBots - Caro G
 * [NPM y Bower](https://bower.io/)-
 * [Node.js](https://nodejs.org/en/) - (Diego Math)
@@ -46,22 +46,22 @@ REFERENCIAS
 * [Angular.js](https://angularjs.org/)
 * [Materialize y CSS avanzado](http://materializecss.com/)
 * [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
-*[Cordoba]-Andres Guillermo Velazquez Gómez
-*[Ardunino]-John Osorio
-*[SQL] -Daniela Zuluaga
-*[BOOSTRAP]-Maria Paz
+* [Cordoba]-Andres Guillermo Velazquez Gómez
+* [Ardunino]-John Osorio
+* [SQL] -Daniela Zuluaga
+* [BOOSTRAP]-Maria Paz
 * Gráficos con JS y HTML5:
   - [D3](https://d3js.org/)-Sebastian Silva
   - [Canvas](http://canvasjs.com/)
   - [SVG](http://svgjs.com/)
   - [C3.js](http://c3js.org/)
 * [Apps moviles con Cordova](https://cordova.apache.org/)
-*[Complejidad de Algoritmos].
+* [Complejidad de Algoritmos].
 * [Charla de circuitos electricos con arduino] Vicky Davila
-*[Charla de CUDA, OPENCL, and Pycuda] -yen Gómez
-*[Android] - Giseth 
-*[Charla genero en tecnológia]-
-*[Charla de .NET]
-*[Manejo de consola en Linux]-
-*[] Ivan que sabe tanto alguna charla.
+* [Charla de CUDA, OPENCL, and Pycuda] -yen Gómez
+* [Android] - Giseth 
+* [Charla genero en tecnológia]-
+* [Charla de .NET]
+* [Manejo de consola en Linux]-
+* [] Ivan que sabe tanto alguna charla.
 
