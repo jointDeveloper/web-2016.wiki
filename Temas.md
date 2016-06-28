@@ -62,7 +62,7 @@ REFERENCIAS
 * [Web Components](http://webcomponents.org/) e [introducción a Polymer](https://www.polymer-project.org/1.0/) - Sebastian Duque Restrepo
 * [Android](https://www.android.com/) - Giseth 
 * [Apps moviles con Cordova](https://cordova.apache.org/) - Andres Guillermo Velazquez Gómez
-* [Charla de .NET](https://www.microsoft.com/net)
+* [Charla de .NET](https://www.microsoft.com/net)y [WinJS](https://developer.microsoft.com/en-us/windows/develop/winjs)
 * [Electron](http://electron.atom.io/) - Sebastian Duque Restrepo
 * [Preprocesadores de CSS](https://abalozz.es/que-es-un-preprocesador-de-css/)
 * [PostCSS](http://postcss.org/)
