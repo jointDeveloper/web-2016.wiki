@@ -30,43 +30,43 @@ REFERENCIAS
 
 ## Temas para charlas futuras:
 * [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
-* [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
-* [Recordando HTML5 y CSS3](http://www.w3schools.com/)
-* [NodeBots](http://nodebots.io/) - Caro Gomez
-* [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
-* [NPM](https://www.npmjs.com/), [Bower](https://bower.io/) y [Node.js](https://nodejs.org/en/) - Diego Math
-* [PHP](http://www.phpya.com.ar/)
-* [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
-* [Express](http://expressjs.com/es/) - Leiver Andres  
-* [Typescript](https://www.typescriptlang.org)
-* [Google App Script](https://www.google.com/script/start/)
-* [JQuery Mobile](https://jquerymobile.com/)
-* [Electron](http://electron.atom.io/) - Sebastian Duque Restrepo
-* [Socket.io](http://socket.io/) y [Event Emitter](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
-* [Angular.js](https://angularjs.org/) - Angie Melissa
-* [Ghost](https://ghost.org/es/)
-* [Preprocesadores de CSS](https://abalozz.es/que-es-un-preprocesador-de-css/)
-* [PostCSS](http://postcss.org/)
+* Complejidad de Algoritmos.
+* [Manejo de consola en Linux](https://www.cesareox.com/docencia/apuntes/linux/) * [Charla de .NET](https://www.microsoft.com/net)
+* [Introducción al desarrollo web con HTML5 y CSS3](http://www.w3schools.com/)
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
-* [Web Components](http://webcomponents.org/) e [introducción a Polymer](https://www.polymer-project.org/1.0/) - Sebastian Duque Restrepo
-* [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
-* [Autenticación](http://noderos.com/autenticacion-por-token-en-nodejs/) por [tokens](https://jwt.io/) y [mejores practicas de seguridad](http://expressjs.com/es/advanced/best-practice-security.html)
-* [Ardunino](https://www.arduino.cc/) - John Osorio
-* [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
-* [Handlebars.js](http://handlebarsjs.com/)
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
-* [Meteor.js](https://www.meteor.com/)
+* [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
+* [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
+* [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
+* [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
+* [PHP](http://www.phpya.com.ar/)
+* [NPM](https://www.npmjs.com/), [Bower](https://bower.io/) y [Node.js](https://nodejs.org/en/) - Diego Math
+* [Socket.io](http://socket.io/) y [Event Emitter](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
+* [Express](http://expressjs.com/es/) - Leiver Andres  
+* [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
+* [Ardunino](https://www.arduino.cc/) - John Osorio
+* [NodeBots](http://nodebots.io/) - Caro Gomez
+* Charla de circuitos eléctricos con arduino - Vicky Davila
+* Charla de CUDA, OPENCL, and Pycuda - yen Gómez
 * Gráficos con JS y HTML5:
   - [D3](https://d3js.org/) - Sebastian Silva
   - [Canvas](http://canvasjs.com/)
   - [SVG](http://svgjs.com/)
   - [C3.js](http://c3js.org/)
-* [Apps moviles con Cordova](https://cordova.apache.org/) - Andres Guillermo Velazquez Gómez
-* Complejidad de Algoritmos.
-* Charla de circuitos eléctricos con arduino - Vicky Davila
-* Charla de CUDA, OPENCL, and Pycuda - yen Gómez
+* [Angular.js](https://angularjs.org/) - Angie Melissa
+* [Handlebars.js](http://handlebarsjs.com/)
+* [Ghost](https://ghost.org/es/)
+* [Meteor.js](https://www.meteor.com/)
+* [Typescript](https://www.typescriptlang.org)
+* [ReactJS](https://facebook.github.io/react/)
+* [Web Components](http://webcomponents.org/) e [introducción a Polymer](https://www.polymer-project.org/1.0/) - Sebastian Duque Restrepo
 * [Android](https://www.android.com/) - Giseth 
+* [Apps moviles con Cordova](https://cordova.apache.org/) - Andres Guillermo Velazquez Gómez
+* [Electron](http://electron.atom.io/) - Sebastian Duque Restrepo
+* [Preprocesadores de CSS](https://abalozz.es/que-es-un-preprocesador-de-css/)
+* [PostCSS](http://postcss.org/)
+* [Autenticación](http://noderos.com/autenticacion-por-token-en-nodejs/) por [tokens](https://jwt.io/) y [mejores practicas de seguridad](http://expressjs.com/es/advanced/best-practice-security.html)
+* [JQuery Mobile](https://jquerymobile.com/)
+* [Google App Script](https://www.google.com/script/start/)
 * Charla genero en tecnológia -
-* [Charla de .NET](https://www.microsoft.com/net)
-* [Manejo de consola en Linux](https://www.cesareox.com/docencia/apuntes/linux/) -
 * [] Ivan que sabe tanto alguna charla.
