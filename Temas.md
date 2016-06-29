@@ -43,7 +43,7 @@ REFERENCIAS
 * [NPM](https://www.npmjs.com/), [Bower](https://bower.io/) y [Node.js](https://nodejs.org/en/) - Diego Math
 * [Socket.io](http://socket.io/) y [Event Emitter](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
 * [Express](http://expressjs.com/es/) - Leiver Andres  
-* [JS avanzado (Mostrando además un poco de EC6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
+* [JS avanzado (Mostrando además un poco de ES6)](https://carlosazaustre.es/blog/ecmascript-6-el-nuevo-estandar-de-javascript/)
 * [Ardunino](https://www.arduino.cc/) - John Osorio
 * [NodeBots](http://nodebots.io/) - Caro Gomez
 * Charla de circuitos eléctricos con arduino - Vicky Davila
