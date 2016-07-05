@@ -17,16 +17,29 @@ Referencias
 ###Implementación
 * http://jointdeveloper.github.io/HTML-CSS
 
-
-REFERENCIAS
+###REFERENCIAS
 * https://goo.gl/TXDDtq
 * http://www.w3schools.com/
 * https://www.freecodecamp.com
 * https://skillcrush.com/skillcrush-10-day-bootcamp/
 
 ## Javascript
+* http://jointdeveloper.github.io/HTML-CSS
 
 ## JQuery
+###Slides
+* https://jointdeveloper.github.io/slides/presentaciones/jQuery.html#/
+
+###Implementación
+* http://jointdeveloper.github.io/Jquery/
+
+###Practica
+* https://github.com/jointDeveloper/Jquery/tree/practica
+
+###Referencias
+* http://jquery.com/
+* http://www.w3schools.com/jquery/
+* http://jqueryui.com/
 
 ## Temas para charlas futuras:
 * [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
