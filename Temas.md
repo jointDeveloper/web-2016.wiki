@@ -17,7 +17,7 @@ Referencias
 ###Implementación
 * http://jointdeveloper.github.io/HTML-CSS
 
-###REFERENCIAS
+###Referencias
 * https://goo.gl/TXDDtq
 * http://www.w3schools.com/
 * https://www.freecodecamp.com
@@ -33,7 +33,7 @@ Referencias
 ###Implementación
 * http://jointdeveloper.github.io/Jquery/
 
-###Practica
+###Práctica
 * https://github.com/jointDeveloper/Jquery/tree/practica
 
 ###Referencias
