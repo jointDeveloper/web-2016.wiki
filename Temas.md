@@ -65,10 +65,12 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 ### 10 Diciembre
 * [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html) - Giseth
 
+### 4 Febrero 2017
+* [PHP](http://www.phpya.com.ar/)
+
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
 * [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
-* [PHP](http://www.phpya.com.ar/)
 * [NPM](https://www.npmjs.com/), [Bower](https://bower.io/) y [Node.js](https://nodejs.org/en/) - Diego Math
 * [Socket.io](http://socket.io/) y [Event Emitter](http://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
 * [Express](http://expressjs.com/es/) - Leiver Andres  
