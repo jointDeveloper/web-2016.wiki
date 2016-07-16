@@ -41,8 +41,15 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 * http://jqueryui.com/
 
 ## Temas para charlas futuras:
+# 20 Agosto
 * [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
+  - Qué es programar, variable, ciclos...etc
+  - Hora de código
 * [Introducción a Linux](https://www.cesareox.com/docencia/apuntes/linux/) 
+  - Qué es linux
+  - Versiones
+  - Comandos y Consola
+___
 * [Introducción al desarrollo web con HTML5 y CSS3](http://www.w3schools.com/)
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
