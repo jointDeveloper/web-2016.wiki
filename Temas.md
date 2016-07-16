@@ -42,10 +42,10 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 
 ## Temas para charlas futuras:
 ### 20 Agosto
-* [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
-  - Qué es programar, variable, ciclos...etc
+* [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es) - Vicky, Yen
+  - Introducción, Qué es programar, variable, ciclos...etc
   - Hora de código
-* [Introducción a Linux](https://www.cesareox.com/docencia/apuntes/linux/) 
+* [Introducción a Linux](https://www.cesareox.com/docencia/apuntes/linux/) - Ivancho
   - Qué es linux
   - Versiones
   - Comandos y Consola
@@ -59,9 +59,12 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 ### 15 Octubre
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
 
-### 
-* [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
-* [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
+### 26 Noviembre
+* [BOOTSTRAP](http://getbootstrap.com/) - Maria Paz?
+
+### 10 Diciembre
+* [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html) - Giseth
+
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
 * [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
@@ -75,7 +78,7 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 * Charla de circuitos eléctricos con arduino - Vicky Davila
 * Charla de CUDA, OPENCL, and Pycuda - yen Gómez
 * Gráficos con JS y HTML5:
-  - [D3](https://d3js.org/) - Sebastian Silva
+  - [D3](https://d3js.org/) - Sebastian Silva 
   - [Canvas](http://canvasjs.com/)
   - [SVG](http://svgjs.com/)
   - [C3.js](http://c3js.org/)
