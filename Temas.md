@@ -49,19 +49,15 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
   - Qué es linux
   - Versiones
   - Comandos y Consola
-___
 
 ### 17 Septiembre
 * [Introducción al desarrollo web con HTML5 y CSS3](http://www.w3schools.com/) -Angélica Aguirre
-___
 
 ### 1 Octubre
 * Introducción a Visión por Conmputador - John Osorio
-___
 
 ### 15 Octubre
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
-___
 
 ### 
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
