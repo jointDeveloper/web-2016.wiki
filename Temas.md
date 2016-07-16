@@ -41,7 +41,7 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 * http://jqueryui.com/
 
 ## Temas para charlas futuras:
-# 20 Agosto
+### 20 Agosto
 * [Introducción al pensamiento lógico](https://docs.google.com/document/d/1GBz94D0-JmgycetdWqwk6GSCHy_-EppJTkUy5z-XusE/edit?hl=es)
   - Qué es programar, variable, ciclos...etc
   - Hora de código
@@ -50,8 +50,16 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
   - Versiones
   - Comandos y Consola
 ___
-* [Introducción al desarrollo web con HTML5 y CSS3](http://www.w3schools.com/)
+### 17 Septiembre
+* [Introducción al desarrollo web con HTML5 y CSS3](http://www.w3schools.com/) -Angélica Aguirre
+___
+### 1 Octubre
+* Introducción a Visión por Conmputador - John Osorio
+___
+### 15 Octubre
 * [Materialize y CSS avanzado](http://materializecss.com/) - Alejandro Rendon
+___
+### 
 * [BOOSTRAP](http://getbootstrap.com/) - Maria Paz
 * [Arquitectura REST](http://www.desarrolloweb.com/articulos/que-es-rest-caracteristicas-sistemas.html)
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
@@ -88,4 +96,3 @@ ___
 * [JQuery Mobile](https://jquerymobile.com/)
 * [Google App Script](https://www.google.com/script/start/)
 * Charla genero en tecnológia -
-* [] Ivan que sabe tanto alguna charla.
