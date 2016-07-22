@@ -68,6 +68,7 @@ Con la ayuda de Cloud9 (https://ide.c9.io/)
 ### 4 Febrero 2017
 * [PHP](http://www.phpya.com.ar/)
 
+### Fecha Pendiente
 * [SQL](http://www.w3schools.com/sql/) - Daniela Zuluaga
 * [Bases de datos NOSQL (MongoDB, CouchDB, ...)](https://www.mongodb.com/es)
 * [Django](https://www.djangoproject.com/) - Jonatan Gutierrez
